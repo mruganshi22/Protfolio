@@ -1,0 +1,8 @@
+POST http://localhost:5000/api/contact/submit
+Content-Type: application/json
+
+{
+  "name": "Mru",
+  "email": "mru@gmail.com",
+  "message": "Hello from VS Code"
+}
